@@ -1,0 +1,32 @@
+{
+    "face_auth_enabled": false,
+    "tool_permissions": {
+        "generate_cad": true,
+        "run_web_agent": true,
+        "write_file": true,
+        "read_directory": true,
+        "read_file": true,
+        "create_project": true,
+        "switch_project": true,
+        "list_projects": true,
+        "system_get_monitoring": false,
+        "system_open_url": false,
+        "system_open_common_destination": false,
+        "system_open_app": false,
+        "system_take_screenshot": true,
+        "system_speed_test": false,
+        "system_get_latest_news": false,
+        "system_send_gmail": true,
+        "system_send_whatsapp": true,
+        "system_power_control": true,
+        "system_volume_control": false,
+        "system_quick_settings": false,
+        "system_file_manager": true,
+        "system_recording": true,
+        "system_play_youtube": false,
+        "system_play_spotify": false
+    },
+    "printers": [],
+    "kasa_devices": [],
+    "camera_flipped": false
+}
